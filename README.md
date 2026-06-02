@@ -16,9 +16,9 @@ O projeto permite que o usuario adicione tarefas, visualize os itens criados, de
 
 ## Tecnologias Utilizadas
 
-- HTML5
-- CSS3
-- JavaScript
+- HTML
+- CSS
+- Java Script
 
 ## Conceitos Praticados
 
@@ -34,17 +34,6 @@ Este projeto foi feito para praticar os seguintes recursos:
 - Evento `mouseover`.
 - Animacao de remocao com `fade-out`.
 
-## Como Executar
-
-1. Clone ou baixe este repositorio.
-2. Abra o arquivo `index.html` no navegador.
-3. Digite uma tarefa no campo de texto.
-4. Clique no botao `+` para adicionar.
-5. Passe o mouse sobre uma tarefa para destacar.
-6. Clique em `X` para excluir uma tarefa.
-
-Nao e necessario instalar dependencias ou iniciar servidor local.
-
 ## Estrutura do Projeto
 
 ```text
@@ -52,7 +41,6 @@ Nao e necessario instalar dependencias ou iniciar servidor local.
 +-- index.html
 +-- style.css
 +-- script.js
-`-- README.md
 ```
 
 ## Arquivos
